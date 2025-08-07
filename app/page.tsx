@@ -72,7 +72,7 @@ const mockMovies: Movie[] = [
 ]
 
 const OMDB_API_KEY = '9817de05'
-const OMDB_BASE_URL = 'http://www.omdbapi.com/'
+const OMDB_BASE_URL = 'https://www.omdbapi.com/'
 
 export default function HomePage() {
   const [searchQuery, setSearchQuery] = useState('')
